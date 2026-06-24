@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Plywood — Built on Strength. Crafted for Generations.</title>
+  <meta name="description" content="Premium plywood solutions trusted by architects, builders, and homeowners across India. 25+ years of excellence in wood manufacturing.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919999999999" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <!-- Quote Request Modal -->
+  <div class="modal-overlay" id="quoteModal">
+    <div class="modal">
+      <button class="modal-close" id="quoteModalClose"><i class="fas fa-times"></i></button>
+      <h2>Request a Quote</h2>
+      <p>Fill in your details and our team will get back to you within 24 hours.</p>
+      <form class="quote-form" id="quoteForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name*" required>
+          <input type="tel" placeholder="Phone Number*" required>
+        </div>
+        <div class="form-row">
+          <input type="email" placeholder="Email Address">
+          <input type="text" placeholder="City">
+        </div>
+        <select>
+          <option value="">Select Product*</option>
+          <option>Commercial Plywood</option>
+          <option>Marine Plywood</option>
+          <option>BWP Grade Plywood</option>
+          <option>Decorative Veneers</option>
+          <option>Block Boards</option>
+          <option>Flush Doors</option>
+          <option>MDF Boards</option>
+          <option>Laminates</option>
+        </select>
+        <textarea rows="3" placeholder="Additional Requirements (Quantity, Dimensions...)"></textarea>
+        <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-icon"><i class="fas fa-tree"></i></span>
+        <span class="logo-text">Premium<span>Plywood</span></span>
+      </a>
+      <nav class="nav" id="nav">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li class="nav-has-mega">
+            <a href="#products">Products <i class="fas fa-chevron-down"></i></a>
+            <div class="mega-menu">
+              <div class="mega-grid">
+                <div class="mega-col">
+                  <h4>Plywood</h4>
+                  <a href="#">Commercial Plywood</a>
+                  <a href="#">Marine Plywood</a>
+                  <a href="#">BWP Grade Plywood</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Boards</h4>
+                  <a href="#">Block Boards</a>
+                  <a href="#">MDF Boards</a>
+                  <a href="#">Flush Doors</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Finishes</h4>
+                  <a href="#">Decorative Veneers</a>
+                  <a href="#">Laminates</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#why-us">Why Us</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#applications">Applications</a></li>
+          <li><a href="#dealer">Dealers</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <a href="#" class="btn btn-primary btn-sm" id="openQuoteBtn">Get a Quote</a>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="container hero-inner">
+      <div class="hero-content">
+        <span class="hero-badge">India's Trusted Plywood Manufacturer</span>
+        <h1>Built on Strength.<br>Crafted for <span class="text-green">Generations.</span></h1>
+        <p class="hero-sub">Premium plywood solutions trusted by architects, builders, and homeowners across India.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn btn-primary btn-lg" id="openQuoteBtn2">Get a Quote</a>
+          <a href="#products" class="btn btn-outline btn-lg">Explore Products</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card"><span class="stat-num" data-count="25">0</span><span class="stat-plus">+</span><span class="stat-label">Years Experience</span></div>
+        <div class="stat-card"><span class="stat-num" data-count="500">0</span><span class="stat-plus">+</span><span class="stat-label">Dealers</span></div>
+        <div class="stat-card"><span class="stat-num" data-count="50000">0</span><span class="stat-plus">+</span><span class="stat-label">Projects</span></div>
+        <div class="stat-card"><span class="stat-badge">ISO</span><span class="stat-label">Certified</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=700&q=80" alt="Premium plywood manufacturing facility" loading="lazy">
+          <div class="about-exp-badge">
+            <span class="exp-num">25+</span>
+            <span>Years of Excellence</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <span class="section-tag">About Us</span>
+          <h2>Crafting Quality Wood Solutions Since 1998</h2>
+          <p>Premium Plywood began with a simple mission — to deliver uncompromised quality in every sheet. Today, we are one of India's most trusted plywood manufacturers, serving dealers, architects, and homeowners across the nation.</p>
+          <p>From sourcing premium timber to precision-engineered pressing, every step is governed by rigorous quality checks and a deep respect for the craft.</p>
+          <div class="about-timeline">
+            <div class="tl-item"><span class="tl-year">1998</span><span class="tl-text">Founded with a vision</span></div>
+            <div class="tl-item"><span class="tl-year">2005</span><span class="tl-text">ISO Certification</span></div>
+            <div class="tl-item"><span class="tl-year">2012</span><span class="tl-text">500+ Dealer Network</span></div>
+            <div class="tl-item"><span class="tl-year">2020</span><span class="tl-text">FSC Certified</span></div>
+            <div class="tl-item"><span class="tl-year">2024</span><span class="tl-text">50,000+ Projects</span></div>
+          </div>
+          <div class="about-highlights">
+            <div class="ah-item"><i class="fas fa-check-circle"></i> Quality Control</div>
+            <div class="ah-item"><i class="fas fa-check-circle"></i> Sustainable Sourcing</div>
+            <div class="ah-item"><i class="fas fa-check-circle"></i> Advanced Manufacturing</div>
+            <div class="ah-item"><i class="fas fa-check-circle"></i> Customer Satisfaction</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section class="section section-gray" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Products</span>
+        <h2>Premium Wood Solutions for Every Need</h2>
+        <p>From structural plywood to exquisite veneers, we offer a complete range of wood products for residential and commercial projects.</p>
+      </div>
+      <div class="products-grid">
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Commercial Plywood</h3>
+            <p>High-strength plywood for furniture, interiors, and general construction. BWP & MR grade available.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1611486212557-88be5ff6f941?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Marine Plywood</h3>
+            <p>Waterproof plywood engineered for extreme humidity and moisture-prone environments. BWP IS:710 grade.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1581852541389-0a8b0dfc38b3?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>BWP Grade Plywood</h3>
+            <p>Boiling Water Proof plywood ideal for kitchen, bathroom, and exterior applications. 100% waterproof.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Decorative Veneers</h3>
+            <p>Premium natural wood veneers with exquisite grain patterns. Perfect for luxury interiors and furniture.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb40a0e98?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Block Boards</h3>
+            <p>Heavy-duty block boards with superior screw-holding capacity. Ideal for shelving, doors, and heavy furniture.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Flush Doors</h3>
+            <p>Engineered flush doors with superior dimensional stability. Smooth finish, ready to paint or veneer.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1534105615257-0beb3737e9af?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>MDF Boards</h3>
+            <p>Medium Density Fibreboard with smooth surfaces. Perfect for CNC routing, painting, and laminate overlays.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="pc-img" style="background-image: url('https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=400&q=80');"></div>
+          <div class="pc-body">
+            <h3>Laminates</h3>
+            <p>High-pressure decorative laminates in a wide range of textures, patterns, and finishes.</p>
+            <a href="#" class="btn-link">Learn More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="section" id="why-us">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Why Choose Us</span>
+        <h2>Engineered for Performance. Built to Last.</h2>
+        <p>Every sheet of Premium Plywood undergoes rigorous testing and quality checks before it reaches your project.</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-tint"></i></div>
+          <h3>Waterproof Technology</h3>
+          <p>Advanced BWP treatment ensures zero delamination even in continuous moisture exposure.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>Termite Resistant</h3>
+          <p>Chemically treated timber core provides long-lasting protection against termites and borers.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-weight-hanging"></i></div>
+          <h3>High Load Bearing</h3>
+          <p>Premium hardwood core with cross-laminated construction delivers exceptional strength.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-leaf"></i></div>
+          <h3>Eco-Friendly Manufacturing</h3>
+          <p>FSC-certified sustainable sourcing and environmentally responsible production processes.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-ruler-combined"></i></div>
+          <h3>Precision Engineering</h3>
+          <p>State-of-the-art pressing and cutting technology ensures consistent thickness and perfect edges.</p>
+        </div>
+        <div class="feature-card">
+          <div class="fc-icon"><i class="fas fa-certificate"></i></div>
+          <h3>Quality Tested</h3>
+          <p>Every batch tested for IS standards — bonding, density, moisture content, and formaldehyde emission.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Manufacturing Process -->
+  <section class="section section-gray" id="process">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Manufacturing Process</span>
+        <h2>From Timber to Treasure</h2>
+        <p>Every sheet of Premium Plywood passes through a meticulous 6-stage manufacturing process.</p>
+      </div>
+      <div class="process-timeline">
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-tree"></i></div>
+          <h4>Timber Selection</h4>
+          <p>Sourcing premium hardwood from certified sustainable forests.</p>
+        </div>
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-flask"></i></div>
+          <h4>Treatment Process</h4>
+          <p>Chemical treatment for termite, borer, and moisture resistance.</p>
+        </div>
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-layer-group"></i></div>
+          <h4>Core Assembly</h4>
+          <p>Cross-layered veneer assembly for dimensional stability.</p>
+        </div>
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-industry"></i></div>
+          <h4>Pressing Technology</h4>
+          <p>High-pressure hydraulic pressing with precise temperature control.</p>
+        </div>
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-search"></i></div>
+          <h4>Quality Inspection</h4>
+          <p>Rigorous IS-standard testing for strength, density, and finish.</p>
+        </div>
+        <div class="pt-step">
+          <div class="pt-icon"><i class="fas fa-box"></i></div>
+          <h4>Packaging & Dispatch</h4>
+          <p>Secure packaging and timely delivery across the dealer network.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Applications Showcase -->
+  <section class="section" id="applications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Applications</span>
+        <h2>Where Premium Quality Shines</h2>
+        <p>From luxury homes to commercial complexes, our plywood is the preferred choice across applications.</p>
+      </div>
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="kitchen">Modular Kitchens</button>
+        <button class="filter-btn" data-filter="interiors">Luxury Interiors</button>
+        <button class="filter-btn" data-filter="office">Office Furniture</button>
+        <button class="filter-btn" data-filter="hotel">Hotels</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="kitchen"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80" alt="Modular Kitchen" loading="lazy"><div class="gi-overlay"><span>Modular Kitchens</span></div></div>
+        <div class="gallery-item" data-category="interiors"><img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400&q=80" alt="Luxury Interiors" loading="lazy"><div class="gi-overlay"><span>Luxury Interiors</span></div></div>
+        <div class="gallery-item" data-category="office"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=400&q=80" alt="Office Furniture" loading="lazy"><div class="gi-overlay"><span>Office Furniture</span></div></div>
+        <div class="gallery-item" data-category="hotel"><img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=400&q=80" alt="Hotels" loading="lazy"><div class="gi-overlay"><span>Hotels</span></div></div>
+        <div class="gallery-item" data-category="commercial"><img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400&q=80" alt="Commercial Spaces" loading="lazy"><div class="gi-overlay"><span>Commercial Spaces</span></div></div>
+        <div class="gallery-item" data-category="residential"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=400&q=80" alt="Residential Projects" loading="lazy"><div class="gi-overlay"><span>Residential Projects</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Dealer Network -->
+  <section class="section section-gray" id="dealer">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Dealer Network</span>
+        <h2>Find a Dealer Near You</h2>
+        <p>With 500+ dealers across India, premium quality is always close by.</p>
+      </div>
+      <div class="dealer-grid">
+        <div class="dealer-info">
+          <div class="dealer-search">
+            <i class="fas fa-search"></i>
+            <input type="text" placeholder="Enter your city or state...">
+            <button class="btn btn-primary btn-sm">Search</button>
+          </div>
+          <div class="dealer-list">
+            <div class="dl-item"><span class="dl-state">Maharashtra</span><span class="dl-count">120+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Uttar Pradesh</span><span class="dl-count">85+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Karnataka</span><span class="dl-count">65+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Tamil Nadu</span><span class="dl-count">55+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Rajasthan</span><span class="dl-count">45+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Gujarat</span><span class="dl-count">40+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">West Bengal</span><span class="dl-count">35+ Dealers</span></div>
+            <div class="dl-item"><span class="dl-state">Delhi NCR</span><span class="dl-count">30+ Dealers</span></div>
+          </div>
+          <a href="#" class="btn btn-primary">Become a Dealer</a>
+        </div>
+        <div class="dealer-map">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/India_map_blank.svg/800px-India_map_blank.svg.png" alt="India Map" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Testimonials</span>
+        <h2>Trusted by Industry Professionals</h2>
+        <p>Hear from architects, builders, and interior designers who choose Premium Plywood.</p>
+      </div>
+      <div class="testimonial-carousel">
+        <div class="testimonial-track" id="testimonialTrack">
+          <div class="testimonial-card">
+            <div class="tc-stars">★★★★★</div>
+            <p>"We've been using Premium Plywood for all our luxury residential projects. The consistency in quality and moisture resistance is unmatched. Highly recommended for premium interiors."</p>
+            <div class="tc-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Ar. Vikram Mehta" loading="lazy">
+              <div><strong>Ar. Vikram Mehta</strong><span>Principal Architect, Mehta Designs</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-stars">★★★★★</div>
+            <p>"As a large-scale contractor, I need materials I can trust. Premium Plywood's BWP grade has never let me down — even in demanding commercial projects. Excellent delivery too."</p>
+            <div class="tc-author">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Rajesh Patel" loading="lazy">
+              <div><strong>Rajesh Patel</strong><span>Building Contractor, Patel Constructions</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="tc-stars">★★★★★</div>
+            <p>"The decorative veneers from Premium Plywood are exquisite. My clients love the natural grain patterns. A go-to brand for all my interior design projects."</p>
+            <div class="tc-author">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&q=80" alt="Priya Sharma" loading="lazy">
+              <div><strong>Priya Sharma</strong><span>Interior Designer, Design Nest</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="carousel-controls">
+          <button class="carousel-btn" id="prevBtn"><i class="fas fa-arrow-left"></i></button>
+          <div class="carousel-dots" id="carouselDots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+          </div>
+          <button class="carousel-btn" id="nextBtn"><i class="fas fa-arrow-right"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section section-gray" id="certifications">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Certifications</span>
+        <h2>Standards We Uphold</h2>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card"><i class="fas fa-certificate"></i><h4>ISO Certified</h4><p>ISO 9001:2015 certified quality management systems.</p></div>
+        <div class="cert-card"><i class="fas fa-leaf"></i><h4>FSC Certified</h4><p>Forest Stewardship Council certified sustainable sourcing.</p></div>
+        <div class="cert-card"><i class="fas fa-shield-alt"></i><h4>Quality Assurance</h4><p>IS 710, IS 303, and IS 1659 compliant manufacturing.</p></div>
+        <div class="cert-card"><i class="fas fa-globe-asia"></i><h4>Environmental Compliance</h4><p>Low formaldehyde emission, eco-friendly production.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner">
+    <div class="container">
+      <h2>Ready to Build with Premium Quality Plywood?</h2>
+      <p>Get in touch with our team for quotes, product samples, or technical specifications.</p>
+      <div class="cta-actions">
+        <a href="#" class="btn btn-light btn-lg" id="openQuoteBtn3">Request Pricing</a>
+        <a href="#contact" class="btn btn-outline-light btn-lg">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FAQ</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <div class="faq-q"><span>What is BWP grade plywood?</span><i class="fas fa-chevron-down"></i></div>
+          <div class="faq-a"><p>BWP (Boiling Water Proof) is the highest grade of plywood that can withstand continuous exposure to water and boiling temperatures. It is ideal for kitchens, bathrooms, and exterior applications.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>What is the difference between MR and BWP plywood?</span><i class="fas fa-chevron-down"></i></div>
+          <div class="faq-a"><p>MR (Moisture Resistant) plywood is suitable for indoor furniture and normal humidity. BWP (Boiling Water Proof) plywood is 100% waterproof and recommended for wet areas like kitchens, bathrooms, and exteriors.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>Do you offer customized sizes?</span><i class="fas fa-chevron-down"></i></div>
+          <div class="faq-a"><p>Yes, we offer customized dimensions for bulk orders. Contact our sales team with your specific requirements and we'll provide a tailored solution.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>How can I become a dealer?</span><i class="fas fa-chevron-down"></i></div>
+          <div class="faq-a"><p>We are expanding our dealer network across India. Visit our Dealer section or contact us directly to discuss partnership opportunities.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q"><span>What is the warranty on your products?</span><i class="fas fa-chevron-down"></i></div>
+          <div class="faq-a"><p>We offer a comprehensive warranty on all our products. Warranty period varies by product category — from 5 years for commercial plywood to 10 years for BWP grade. Contact us for detailed warranty terms.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section section-gray" id="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Contact Us</span>
+        <h2>Get in Touch</h2>
+        <p>Reach out for quotes, product information, or partnership inquiries.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form">
+          <form id="contactForm">
+            <div class="form-row">
+              <input type="text" placeholder="Your Name*" required>
+              <input type="tel" placeholder="Phone Number*" required>
+            </div>
+            <div class="form-row">
+              <input type="email" placeholder="Email Address">
+              <input type="text" placeholder="City">
+            </div>
+            <select>
+              <option value="">Select Product*</option>
+              <option>Commercial Plywood</option>
+              <option>Marine Plywood</option>
+              <option>BWP Grade Plywood</option>
+              <option>Decorative Veneers</option>
+              <option>Block Boards</option>
+              <option>Flush Doors</option>
+              <option>MDF Boards</option>
+              <option>Laminates</option>
+            </select>
+            <textarea rows="4" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+        <div class="contact-info">
+          <div class="ci-item"><i class="fas fa-map-marker-alt"></i><div><strong>Head Office</strong><span>123 Industrial Area, New Delhi - 110001, India</span></div></div>
+          <div class="ci-item"><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><span>+91 99999 99999</span></div></div>
+          <div class="ci-item"><i class="fas fa-envelope"></i><div><strong>Email</strong><span>info@premiumplywood.in</span></div></div>
+          <div class="ci-item"><i class="fas fa-clock"></i><div><strong>Working Hours</strong><span>Mon – Sat: 9:00 AM – 6:00 PM</span></div></div>
+          <div class="contact-map">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.4!2d77.2!3d28.6!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM2JzAwLjAiTiA3N8KwMTInMDAuMCJF!5e0!3m2!1sen!2sin!4v1" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Preview -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">From Our Blog</span>
+        <h2>Latest in Plywood & Interiors</h2>
+      </div>
+      <div class="blog-grid">
+        <div class="blog-card">
+          <img src="https://images.unsplash.com/photo-1618220179428-22790b461013?w=400&q=80" alt="How to Choose the Right Plywood" loading="lazy">
+          <div class="bc-body">
+            <span class="bc-date">June 5, 2026</span>
+            <h4>How to Choose the Right Plywood for Your Project</h4>
+            <p>A complete guide to understanding plywood grades, thickness, and applications.</p>
+            <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card">
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=400&q=80" alt="Waterproof Plywood Guide" loading="lazy">
+          <div class="bc-body">
+            <span class="bc-date">May 22, 2026</span>
+            <h4>Why Waterproof Plywood is Essential for Kitchens</h4>
+            <p>Understand why BWP grade plywood is the smart choice for modern modular kitchens.</p>
+            <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="blog-card">
+          <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=400&q=80" alt="Sustainable Wood" loading="lazy">
+          <div class="bc-body">
+            <span class="bc-date">May 10, 2026</span>
+            <h4>Sustainable Plywood: Building Responsibly</h4>
+            <p>How FSC certification and responsible sourcing are shaping the future of wood products.</p>
+            <a href="#" class="btn-link">Read More <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Catalog -->
+  <section class="section section-gray" id="catalog">
+    <div class="container">
+      <div class="catalog-banner">
+        <div class="cb-content">
+          <h2>Download Our Product Catalog</h2>
+          <p>Get detailed specifications, size charts, and application guides for our complete product range.</p>
+          <a href="#" class="btn btn-primary"><i class="fas fa-download"></i> Download Catalog (PDF, 12 MB)</a>
+        </div>
+        <div class="cb-icon"><i class="fas fa-file-pdf"></i></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-brand">
+          <a href="#" class="logo">
+            <span class="logo-icon"><i class="fas fa-tree"></i></span>
+            <span class="logo-text">Premium<span>Plywood</span></span>
+          </a>
+          <p>India's trusted plywood manufacturer delivering strength, durability, and premium quality since 1998.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="#">Commercial Plywood</a>
+          <a href="#">Marine Plywood</a>
+          <a href="#">BWP Grade Plywood</a>
+          <a href="#">Decorative Veneers</a>
+          <a href="#">Block Boards</a>
+          <a href="#">Flush Doors</a>
+          <a href="#">MDF Boards</a>
+          <a href="#">Laminates</a>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <a href="#about">About Us</a>
+          <a href="#process">Manufacturing</a>
+          <a href="#applications">Applications</a>
+          <a href="#dealer">Dealer Network</a>
+          <a href="#testimonials">Testimonials</a>
+          <a href="#faq">FAQ</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Dealer Inquiry</h4>
+          <p>Interested in becoming a dealer? Get in touch with our partnership team.</p>
+          <a href="tel:+919999999999" class="footer-phone"><i class="fas fa-phone-alt"></i> +91 99999 99999</a>
+          <a href="mailto:dealers@premiumplywood.in" class="footer-email"><i class="fas fa-envelope"></i> dealers@premiumplywood.in</a>
+          <div class="footer-newsletter">
+            <h4>Newsletter</h4>
+            <form>
+              <input type="email" placeholder="Enter your email" required>
+              <button type="submit"><i class="fas fa-arrow-right"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Premium Plywood Industries. All rights reserved.</p>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
